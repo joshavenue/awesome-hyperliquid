@@ -87,6 +87,7 @@
 
 
 - [Floatout](https://floatout.xyz/) - Launch a branded, non-custodial Hyperliquid trading site with perps and HIP-4 prediction markets, no code needed. The site earns builder-code fees.
+- [Kurai](https://kurai.trade) - Browser trading terminal for Hyperliquid perps with a P&L journal. Your wallet signs.
 
 ## Contribute
 
